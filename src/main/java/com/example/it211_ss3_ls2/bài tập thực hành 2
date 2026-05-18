@@ -1,0 +1,39 @@
+1. Thành phần HTTP Request
+Method: POST
+URL: /api/sanpham
+Headers:
+Host: địa chỉ server
+Content-Type: kiểu dữ liệu gửi lên (application/json)
+Accept: kiểu dữ liệu client muốn nhận
+Body:
+JSON
+{
+  "id": 1,
+  "name": "Laptop",
+  "price": 1500
+}
+2. Thành phần HTTP Response
+Status Line:
+http
+HTTP/1.1 201 Created
+Header:
+http
+Content-Type: application/json
+Body:
+JSON
+{
+  "message": "Product created successfully"
+}
+201 Created
+Thuộc nhóm: 2xx
+Ý nghĩa: tạo dữ liệu thành công.
+3. GET /api/sanpham/999 không tồn tại
+http
+404 Not Found
+
+Ý nghĩa: tài nguyên không tồn tại.
+4. Lỗi server không xác định
+http
+500 Internal Server Error
+
+Ý nghĩa: server gặp lỗi khi xử lý request.
